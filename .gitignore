@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
+.pytest_cache/
+.coverage
+build/
+dist/
+output*.yaml
+output*.yml
+*.pdf
+*.zip
